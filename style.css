@@ -1,0 +1,54 @@
+*{
+    box-sizing: content-box;
+    margin:0;
+    padding: 0;
+}
+
+.container{
+    max-width: 80rem;
+    margin: auto;
+    padding: 2rem;
+    
+    
+}
+
+article{
+    padding: 2em;
+    margin-bottom: 1em;
+
+}
+
+.grid{
+    display: flex;
+}
+
+.grid article{
+    width: 50%;
+}
+
+.grid article:first-of-type{
+    border: 2px solid gold;
+}
+
+footer a{
+    color: green;
+
+}
+
+.pricetag > span{
+    font-weight: 500;
+    font-size: 2rem;
+}
+
+h2 + p {
+    color: red;
+}
+
+button:hover {
+    background-color: brown;
+    color: aqua;
+}
+
+.features li:nth-child(even){
+    background-color: lightgreen;
+}
